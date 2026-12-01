@@ -1,11 +1,11 @@
-# 🎄 Advent of Code Solutions ✨
+# 🎄 Macbeths Advent of Code Solution✨
 
-Ho, ho, ho—welcome to my **Advent of Code** repository! 🎅💻
+Ho, ho, ho, welcome to my **Advent of Code** repository! 🎅💻
 
 The main aim of this project is to **track my daily progress**, keep myself **motivated** throughout the challenge, and celebrate every single star earned along the way. 
 Each day, I tackle a new coding puzzle and upload the problem statement, puzzle input, and my Python solution right here to document the journey!
 
-> **⚠️ Friendly Heads-Up:** These are 100% my own human-written solutions—**I do not use AI to solve my code!** They might not always be the most optimized or clever one-liners out there, because cracking the logic yourself and having fun is the real holiday magic! ✨
+> **⚠️ Friendly Heads Up:** These are 100% my own human written solutions **I do not use AI to solve my code!** They might not always be the most optimized or clever one liners out there, because cracking the logic yourself and having fun is the real holiday magic! ✨
 
 ---
 
