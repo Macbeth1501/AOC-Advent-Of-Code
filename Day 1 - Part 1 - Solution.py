@@ -1,6 +1,8 @@
 """The first approach that comes to my mind is to create a fixed array of size 1000 (As i noticed input range is 1 -1000) and initialize all elements to 0.
 Then for each input increase the value at that index by 1. Finally we can interate through the whole array and find the top 3 values"""
 # Approach Name : Frequency Array Approach
+# Time Complexity : O(N) , where N is the number of input lines
+# Space Complexity : O(1)
 
 
 freq_array = [0] * 1000 # Create a fixed array of size 1000 and initialize all elements to 0

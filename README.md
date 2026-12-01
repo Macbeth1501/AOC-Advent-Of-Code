@@ -1,4 +1,4 @@
-# 🎄 Macbeths Advent of Code Solution✨
+# 🎄 Macbeths Advent of Code Solution ✨
 
 Ho, ho, ho, welcome to my **Advent of Code** repository! 🎅💻
 
