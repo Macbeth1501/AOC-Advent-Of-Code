@@ -18,7 +18,7 @@ Day N - PS - <Problem Name>.txt
 Day N - Input.txt
 Day N - Solution.py
 ```
-If I am abale to solve only first part of the puzzle then the files will follow  this convention:
+If I am able to solve only first part of the puzzle then the files will follow  this convention:
 
 ```text
 Day N - Part 1 - PS - <Problem Name>.txt
