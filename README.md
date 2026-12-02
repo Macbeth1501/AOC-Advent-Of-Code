@@ -14,11 +14,17 @@ Each day, I tackle a new coding puzzle and upload the problem statement, puzzle 
 Each puzzle part consists of three files following this neat format:
 
 ```text
-Day N - Part 1/2 - PS - <Problem Name>.txt
-Day N - Part 1/2 - Input.txt
-Day N - Part 1/2 - Solution.py
+Day N - PS - <Problem Name>.txt
+Day N - Input.txt
+Day N - Solution.py
 ```
+If I am abale to solve only first part of the puzzle then the files will follow  this convention:
 
+```text
+Day N - Part 1 - PS - <Problem Name>.txt
+Day N - Part 1 - Input.txt
+Day N - Part 1 - Solution.py
+```
 ### What Each File Does
 * **`PS - <Problem Name>.txt`**: The **Problem Statement** (description and rules) for that specific day and part.
 * **`Input.txt`**: The raw **puzzle input** data used to test and run the solution.
@@ -26,9 +32,9 @@ Day N - Part 1/2 - Solution.py
 
 ### Example
 ```text
-Day 1 - Part 1 - PS - Dusty Shed.txt
-Day 1 - Part 1 - Input.txt
-Day 1 - Part 1 - Solution.py
+Day 1 - PS - Dusty Shed.txt
+Day 1 - Input.txt
+Day 1 - Solution.py
 ```
 
 ---
@@ -60,7 +66,7 @@ Want to try out my solutions on your own machine? Here's how to get everything r
 
 | Day | Part 1 | Part 2 |
 | :---: | :---: | :---: |
-| Day 01 | ✅ | ⬜ |
+| Day 01 | ✅ | ✅ |
 | Day 02 | ⬜ | ⬜ |
 | Day 03 | ⬜ | ⬜ |
 | Day 04 | ⬜ | ⬜ |
