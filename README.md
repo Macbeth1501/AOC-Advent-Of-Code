@@ -18,12 +18,13 @@ Day N - PS - <Problem Name>.txt
 Day N - Input.txt
 Day N - Solution.py
 ```
-If I am able to solve only first part of the puzzle then the files will follow  this convention:
+If I am able to solve only first part of the puzzle or if the solution code is divided into 2 files for each part, then the follwoing format will be followed:
 
 ```text
-Day N - Part 1 - PS - <Problem Name>.txt
-Day N - Part 1 - Input.txt
+Day N - PS - <Problem Name>.txt
+Day N - Input.txt
 Day N - Part 1 - Solution.py
+Day N - Part 2 - Solution.py (Present only if I am able to solve it)
 ```
 ### What Each File Does
 * **`PS - <Problem Name>.txt`**: The **Problem Statement** (description and rules) for that specific day and part.
