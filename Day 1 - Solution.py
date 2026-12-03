@@ -18,6 +18,8 @@ def build_frequency_array ( filename: str, size: int = MAX_VALUE ) -> list[int]:
             freq_array[ number - 1] += 1 
     return freq_array
 
+# Part 1 Starts here
+
 def find_top_three_indices( freq: list[int]) -> tuple[int, int, int]:
     """
     Return the indices of the three highest frequencies.
@@ -37,6 +39,17 @@ def find_top_three_indices( freq: list[int]) -> tuple[int, int, int]:
             third = i
 
     return first, second, third
+
+
+def product_of_top_three(filename: str = INPUT_FILE) -> int:
+    """Main orchestration: build frequencies → find top 3 → return product."""
+    freq = build_frequency_array(filename)
+    first, second, third = find_top_three_indices(freq)
+
+    # Convert back to 1-based numbers
+    return (first + 1) * (second + 1) * (third + 1)
+
+# Part 2 Starts Here
 
 def find_bottom_three_indices( freq: list[int]) -> tuple[int, int, int]:
     """
@@ -58,14 +71,6 @@ def find_bottom_three_indices( freq: list[int]) -> tuple[int, int, int]:
                 third = i
 
     return first, second, third
-
-def product_of_top_three(filename: str = INPUT_FILE) -> int:
-    """Main orchestration: build frequencies → find top 3 → return product."""
-    freq = build_frequency_array(filename)
-    first, second, third = find_top_three_indices(freq)
-
-    # Convert back to 1-based numbers
-    return (first + 1) * (second + 1) * (third + 1)
 
 def product_of_bottom_three(filename: str = INPUT_FILE) -> int:
     """Main orchestration: build frequencies → find bottom 3 → return product."""
