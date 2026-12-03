@@ -62,12 +62,12 @@ Want to try out my solutions on your own machine? Here's how to get everything r
 
 ## 📊 Progress Tracker
 
-> **Legend:** ✅ Completed | ⬜ Pending
+> **Legend:** ✅ Completed | ⬜ Pending | ❌ Failed to solve
 
 | Day | Part 1 | Part 2 |
 | :---: | :---: | :---: |
 | Day 01 | ✅ | ✅ |
-| Day 02 | ⬜ | ⬜ |
+| Day 02 | ✅ | ⬜ |
 | Day 03 | ⬜ | ⬜ |
 | Day 04 | ⬜ | ⬜ |
 | Day 05 | ⬜ | ⬜ |
