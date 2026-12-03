@@ -1,6 +1,6 @@
 """ 
 
-Here is my ideation for this problem:
+Here is my ideation for this problems:
 this pattern repeats it self roygbvroygbvro.....
 we can assign each letter a number
 
