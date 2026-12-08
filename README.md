@@ -69,7 +69,7 @@ Want to try out my solutions on your own machine? Here's how to get everything r
 | :---: | :---: | :---: |
 | Day 01 | ✅ | ✅ |
 | Day 02 | ✅ | ✅ |
-| Day 03 | ⬜ | ⬜ |
+| Day 03 | ✅ | ⬜ |
 | Day 04 | ⬜ | ⬜ |
 | Day 05 | ⬜ | ⬜ |
 | Day 06 | ⬜ | ⬜ |
